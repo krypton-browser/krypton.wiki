@@ -1,5 +1,3 @@
-## About
-
 List of IPC channels that connect renderer and service functions.
 
 <br/>
